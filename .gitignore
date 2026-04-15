@@ -1,0 +1,25 @@
+# .gitignore
+
+# Ambiente virtual
+venv/
+env/
+.venv/
+
+# Arquivos Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivo com credenciais (NÃO COMMITAR!)
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
